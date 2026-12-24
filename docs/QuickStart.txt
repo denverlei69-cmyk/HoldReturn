@@ -1,0 +1,17 @@
+﻿HoldReturn 1.0.0  ·  Windows x64
+
+解压后运行 HoldReturn.exe，程序在系统托盘显示 A 图标。
+双击图标预览，右键图标切换动效、暂停或退出。
+在 ChatGPT 或 Codex 桌面端，先点空白输入框，指针留在框内。
+按住右键约 0.5 秒，看到 ↵ 就松开。短按仍打开菜单。
+务必先确认焦点，Enter 可能发送消息或确认按钮。程序不会自动选择建议。
+配置保存在 %LOCALAPPDATA%\HoldReturn\choice.txt。程序无需联网。
+
+Extract and run HoldReturn.exe. Look for the A icon in the Windows system tray.
+Double-click to preview. Right-click the icon to change styles, pause or exit.
+Focus an empty input in the ChatGPT or Codex desktop app and keep the pointer there.
+Hold the right mouse button for about 0.5 seconds. Release when ↵ appears.
+A short right-click keeps the context menu. Check focus first. Enter can submit
+a message or activate a button. HoldReturn does not choose suggestions for you.
+
+https://github.com/denverlei69-cmyk/HoldReturn

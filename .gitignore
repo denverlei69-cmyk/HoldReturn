@@ -1,0 +1,9 @@
+/build/
+/dist/
+.vs/
+*.user
+*.log
+*.exe
+*.pdb
+choice.txt*
+Thumbs.db
